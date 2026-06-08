@@ -3,9 +3,8 @@ Dados do aluno
 -Primeiro Nome: Sabine
 -Profissao: QA Analyst
 -Cidade: Blumenau
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+
+Exercicio EBAC de Git e GitHub concluido.
 
 Obrigado!!!
 
